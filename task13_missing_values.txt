@@ -1,0 +1,6 @@
+==================================================
+Task 13: Dropping missing values
+==================================================
+Rows before dropping missing values: 32
+Rows after dropping missing values: 32
+Rows with missing values removed: 0 

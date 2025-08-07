@@ -1,0 +1,4 @@
+==================================================
+Task 7: Creating box plot for disp vs hp
+==================================================
+✓ Box plots saved as 'task7_boxplot.png' 

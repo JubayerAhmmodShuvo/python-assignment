@@ -1,0 +1,6 @@
+==================================================
+Task 12: Removing duplicate rows
+==================================================
+Rows before removing duplicates: 32
+Rows after removing duplicates: 32
+Duplicates removed: 0 

@@ -1,0 +1,4 @@
+==================================================
+Task 8: Creating pair plot using seaborn
+==================================================
+✓ Pair plot saved as 'task8_pairplot.png' 

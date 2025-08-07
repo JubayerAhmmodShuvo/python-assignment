@@ -1,0 +1,4 @@
+==================================================
+Task 15: Dropping missing values (redundant)
+==================================================
+Final dataset shape after cleaning: (32, 12) 

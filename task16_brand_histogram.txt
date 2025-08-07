@@ -1,0 +1,29 @@
+==================================================
+Task 16: Creating histogram for cars per brand
+==================================================
+✓ Brand histogram saved as 'task16_brand_histogram.png'
+
+Brand distribution:
+Merc        7
+Mazda       2
+Fiat        2
+Toyota      2
+Hornet      2
+Duster      1
+Camaro      1
+Maserati    1
+Ferrari     1
+Ford        1
+Lotus       1
+Porsche     1
+Pontiac     1
+AMC         1
+Valiant     1
+Dodge       1
+Datsun      1
+Honda       1
+Chrysler    1
+Lincoln     1
+Cadillac    1
+Volvo       1
+Name: count, dtype: int64 

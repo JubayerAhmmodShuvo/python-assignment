@@ -1,0 +1,4 @@
+==================================================
+Task 6: Creating histograms for all variables
+==================================================
+✓ Histograms saved as 'task6_histograms.png' 

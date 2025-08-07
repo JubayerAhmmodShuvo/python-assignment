@@ -1,0 +1,17 @@
+==================================================
+Task 14: Finding null values
+==================================================
+Null values in each column:
+Unnamed: 0    0
+mpg           0
+cyl           0
+disp          0
+hp            0
+drat          0
+wt            0
+qsec          0
+vs            0
+am            0
+gear          0
+carb          0
+dtype: int64 

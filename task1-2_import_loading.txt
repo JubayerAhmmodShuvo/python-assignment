@@ -1,0 +1,8 @@
+============================================================
+CYB810: Analytics for Security and Privacy
+Lab Activity - Week 4 - Data Analytics
+============================================================
+
+Task 2: Loading the dataset...
+✓ Dataset loaded successfully!
+Dataset shape: (32, 12) 
